@@ -1,0 +1,8 @@
+Dataset,Total Records,Total Columns,Missing Values,Duplicate Records
+Assessments,206,6,11,0
+Courses,22,3,0,0
+Student Assessment,173912,5,173,0
+Student Information,32593,12,1111,0
+Student Registration,32593,5,22566,0
+Student VLE Activity,10655280,6,0,787170
+VLE Information,6364,6,10486,0
